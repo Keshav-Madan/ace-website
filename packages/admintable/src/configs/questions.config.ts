@@ -51,7 +51,7 @@ export const questions: any = {
     "social-media-storyboard",
     "marketing-campaign-proposal",  
   ],
-  "Video Editing & Animation": [
+  "Video Editing": [
     "tech-animation-gif",
     "tech-explainer-video",
     "product-showcase-video",
@@ -67,7 +67,7 @@ export const questions: any = {
     "design-a-flyer-with-clear-hierarchy",
     "develop-a-mini-brand-identity"
   ],
-  "UI/UX": [
+  "Designing": [
     "medical-dashboard-redesign",
     "finance-app-redesign-for-accessibility",
     "end-to-end-user-journey-analysis-and-redesign",
@@ -110,6 +110,11 @@ export const questions: any = {
     "upload-your-previous-work",
     "photography-task-1",
     "photography-task-2"
+  ],
+  "Visuals": [
+    "upload-your-previous-work",
+    "task-1",
+    "task-2"
   ],
   "Security": [
     "who-is-who?",
